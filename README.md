@@ -27,7 +27,7 @@ São criados dois arquivos:
 
 ## 2. Configurar o SSH
 
-Crie (ou edite) o arquivo `~/.ssh/config` com qualquer editor e cole:
+Crie (ou edite) o arquivo `~/.ssh/config` com qualquer editor de texto (vim,vscode,bloco de notas, etc.) e cole:
 
 ```
 Host github.com
